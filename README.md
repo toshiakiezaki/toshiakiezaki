@@ -23,9 +23,9 @@
 ### $ dailyquote_
 
 <!-- dailyquote:start -->
-<p>I admire those who do good and expect nothing in return.</p>
+<p>When the root is strong, the fruit is sweet.</p>
 
-<p>Roy T. Bennett</p>
+<p>Bob Marley</p>
 <!-- dailyquote:end -->
 
 [^1]: Showing data only from public repositories
