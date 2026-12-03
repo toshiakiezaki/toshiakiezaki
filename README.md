@@ -23,9 +23,9 @@
 ### $ dailyquote_
 
 <!-- dailyquote:start -->
-<p>When the root is strong, the fruit is sweet.</p>
+<p>He who is not contented with what he has, would not be contented with what he would like to have.</p>
 
-<p>Bob Marley</p>
+<p>Socrates</p>
 <!-- dailyquote:end -->
 
 [^1]: Showing data only from public repositories
