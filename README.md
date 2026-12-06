@@ -23,9 +23,9 @@
 ### $ dailyquote_
 
 <!-- dailyquote:start -->
-<p>It is the greatest of all mistakes to do nothing because you can only do little; do something.</p>
+<p>Happiness is not something ready made. It comes from your own actions.</p>
 
-<p>Sydney Smith</p>
+<p>Dalai Lama</p>
 <!-- dailyquote:end -->
 
 [^1]: Showing data only from public repositories
