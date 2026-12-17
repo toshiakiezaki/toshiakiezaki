@@ -23,9 +23,9 @@
 ### $ dailyquote_
 
 <!-- dailyquote:start -->
-<p>Doing the best at this moment puts you in the best place for the next moment.</p>
+<p>A fear of weakness only strengthens weakness.</p>
 
-<p>Oprah Winfrey</p>
+<p>Criss Jami</p>
 <!-- dailyquote:end -->
 
 [^1]: Showing data only from public repositories
