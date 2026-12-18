@@ -23,9 +23,9 @@
 ### $ dailyquote_
 
 <!-- dailyquote:start -->
-<p>A fear of weakness only strengthens weakness.</p>
+<p>It's okay to be discouraged. It's not okay to quit.</p>
 
-<p>Criss Jami</p>
+<p>Ryan Holiday</p>
 <!-- dailyquote:end -->
 
 [^1]: Showing data only from public repositories
