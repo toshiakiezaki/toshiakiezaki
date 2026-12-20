@@ -23,9 +23,9 @@
 ### $ dailyquote_
 
 <!-- dailyquote:start -->
-<p>Live life as though nobody is watching, and express yourself as though everyone is listening.</p>
+<p>It is hard to fail, but it is worse never to have tried to succeed.</p>
 
-<p>Nelson Mandela</p>
+<p>Theodore Roosevelt</p>
 <!-- dailyquote:end -->
 
 [^1]: Showing data only from public repositories
