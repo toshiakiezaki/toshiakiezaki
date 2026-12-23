@@ -23,9 +23,9 @@
 ### $ dailyquote_
 
 <!-- dailyquote:start -->
-<p>In the long run, the sharpest weapon of all is a kind and gentle spirit.</p>
+<p>If I can laugh, I can live.</p>
 
-<p>Anne Frank</p>
+<p>Christopher Reeve</p>
 <!-- dailyquote:end -->
 
 [^1]: Showing data only from public repositories
