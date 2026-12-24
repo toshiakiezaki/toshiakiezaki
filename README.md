@@ -23,9 +23,9 @@
 ### $ dailyquote_
 
 <!-- dailyquote:start -->
-<p>If I can laugh, I can live.</p>
+<p>When you have a dream, you've got to grab it and never let go.</p>
 
-<p>Christopher Reeve</p>
+<p>Carol Burnett</p>
 <!-- dailyquote:end -->
 
 [^1]: Showing data only from public repositories
