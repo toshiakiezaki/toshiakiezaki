@@ -23,9 +23,9 @@
 ### $ dailyquote_
 
 <!-- dailyquote:start -->
-<p>Where there is no struggle, there is no strength.</p>
+<p>We are willing to believe anything other than the truth.</p>
 
-<p>Oprah Winfrey</p>
+<p>Carlos Ruiz Zafon</p>
 <!-- dailyquote:end -->
 
 [^1]: Showing data only from public repositories
