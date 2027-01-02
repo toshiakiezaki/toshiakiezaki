@@ -23,9 +23,9 @@
 ### $ dailyquote_
 
 <!-- dailyquote:start -->
-<p>Nobody goes through life without a scar.</p>
+<p>Go as far as you can see and you will see further.</p>
 
-<p>Carol Burnett</p>
+<p>Zig Ziglar</p>
 <!-- dailyquote:end -->
 
 [^1]: Showing data only from public repositories
